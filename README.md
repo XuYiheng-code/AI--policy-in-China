@@ -15,7 +15,7 @@
 - 📊 **[中央层运行报告 PDF（2026-11-15，34 页，含 652 条政策清单）](docs/reports/central_report_20261115.pdf)**
 - 🗂 **[中央层数据](data/)**：政策清单、来源记录、检索日志、正文
 - 📦 **[中央层政策原件（Release 附件，约 790 MB）](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-central-20261115)**：818 条记录的官网原件与附件
-- 🗺 **省级（13 个单元，独立 A/B 政策合计 4,035 份）**：每省有现状说明 PDF、数据文件夹和原件 Release
+- 🗺 **省级（14 个单元，独立 A/B 政策合计 4,131 份）**：每省有现状说明 PDF、数据文件夹和原件 Release
 
 | 省份 | 底稿 | 独立政策 | A / B | 现状说明 | 数据 | 原件 |
 |---|---|---:|---|---|---|---|
@@ -32,6 +32,7 @@
 | 广东省 | 2026-11-26 | 329 | 108 / 221 | [PDF](docs/reports/guangdong_report_20261126.pdf) | [guangdong/](data/provincial/guangdong/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-guangdong-20261126)（1.0 GB） |
 | 重庆市 | 2026-11-29 | 304 | 74 / 230 | [PDF](docs/reports/chongqing_report_20261129.pdf) | [chongqing/](data/provincial/chongqing/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-chongqing-20261129)（219 MB） |
 | 陕西省 | 2026-11-24 | 166 | 39 / 127 | [PDF](docs/reports/shaanxi_report_20261125.pdf) | [shaanxi/](data/provincial/shaanxi/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-shaanxi-20261125)（103 MB） |
+| 甘肃省 | 2026-12-02 | 96 | 12 / 84 | [PDF](docs/reports/gansu_report_20261202.pdf) | [gansu/](data/provincial/gansu/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-gansu-20261202)（151 MB） |
 
 <br clear="right">
 
@@ -42,7 +43,7 @@
 | P0 准备 | 执行环境、名录、建库脚本 | 🔄 基本就绪，验收门 G0 未过 |
 | P1 试点 | 11 个单元全流程，校准口径与提示词 | ⬜ 未做（先行开展了中央采集） |
 | P2 中央 | 66 个机关单元 | 🔄 采集中，见下方摘要 |
-| P3 省级 | 32 个单元 | 🔄 浙江、北京、天津、上海、江苏、安徽、福建、江西、山东、湖南、广东、重庆、陕西 13 个单元已整理（均未验收），其余未开始 |
+| P3 省级 | 32 个单元 | 🔄 浙江、北京、天津、上海、江苏、安徽、福建、江西、山东、湖南、广东、重庆、陕西、甘肃 14 个单元已整理（均未验收），其余未开始 |
 | P4 第三层 | 451 个单元，按省分批 | ⬜ |
 | P5 全库质检 | 去重、关系、召回估计、冻结 v1.0 | ⬜ |
 
@@ -96,6 +97,7 @@
 | 广东 | 329 | 108 | 309 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；28 项边界、19 条待定等裁决；法宝全量 5,780 条题录中 338 份本级文件没对上官网件；横琴合作区层级未定 |
 | 重庆 | 304 | 74 | 280 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；19 项边界、4 条待定（智能网联汽车 3 条）等裁决；998 条法宝题录没对上官网件（段落以 AI 为主的 43 条已写查找结果）；门户和部门检索均为分词匹配；功能区层级口径未定 |
 | 陕西 | 166 | 39 | 166 份（执行方口径：公开版本已保存） | 7 份边界政策、9 条待定等裁决；七条路由未关闭；132 份法宝题录没对上官网件 |
+| 甘肃 | 96 | 12 | 76 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；全省网站对脚本 412，检索和下载经浏览器代取；13 项边界、4 份阅读层改判 C 待确认；146 条法宝题录没对上官网件（标题或段落直接讲 AI 的 6 条已写查找结果）；8 个小站 15 条、原乡村振兴局站 12 条未取 |
 
 各省数据文件夹的文件：`policies.csv`（独立政策，一行一份）、`source_records.csv`（来源记录）、`route_status.csv`（R1–R7 检索状态）、`search_log.csv`（检索日志，山东无）、`agency_coverage.csv`（机关覆盖）、`qc_*.csv`（重复、日期、相似文件核查）、`texts/`（正文）。北大法宝题录清单不公开。
 
