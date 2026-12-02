@@ -15,7 +15,7 @@
 - 📊 **[中央层运行报告 PDF（2026-11-15，34 页，含 652 条政策清单）](docs/reports/central_report_20261115.pdf)**
 - 🗂 **[中央层数据](data/)**：政策清单、来源记录、检索日志、正文
 - 📦 **[中央层政策原件（Release 附件，约 790 MB）](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-central-20261115)**：818 条记录的官网原件与附件
-- 🗺 **省级（16 个单元，独立 A/B 政策合计 4,354 份）**：每省有现状说明 PDF、数据文件夹和原件 Release
+- 🗺 **省级（17 个单元，独立 A/B 政策合计 4,497 份）**：每省有现状说明 PDF、数据文件夹和原件 Release
 
 | 省份 | 底稿 | 独立政策 | A / B | 现状说明 | 数据 | 原件 |
 |---|---|---:|---|---|---|---|
@@ -23,6 +23,7 @@
 | 北京市 | 2026-11-27 | 427 | 110 / 317 | [PDF](docs/reports/beijing_report_20261127.pdf) | [beijing/](data/provincial/beijing/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-beijing-20261127)（490 MB） |
 | 天津市 | 2026-11-28 | 208 | 49 / 159 | [PDF](docs/reports/tianjin_report_20261128.pdf) | [tianjin/](data/provincial/tianjin/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-tianjin-20261128)（65 MB） |
 | 河北省 | 2026-12-02 | 89 | 28 / 61 | [PDF](docs/reports/hebei_report_20261202.pdf) | [hebei/](data/provincial/hebei/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-hebei-20261202)（29 MB） |
+| 山西省 | 2026-12-02 | 143 | 15 / 128 | [PDF](docs/reports/shanxi_report_20261202.pdf) | [shanxi/](data/provincial/shanxi/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-shanxi-20261202)（258 MB） |
 | 内蒙古自治区 | 2026-12-02 | 134 | 22 / 112 | [PDF](docs/reports/neimenggu_report_20261202.pdf) | [neimenggu/](data/provincial/neimenggu/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-neimenggu-20261202)（250 MB） |
 | 上海市 | 2026-11-23 | 278 | 66 / 212 | [PDF](docs/reports/shanghai_report_20261123.pdf) | [shanghai/](data/provincial/shanghai/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-shanghai-20261123)（432 MB） |
 | 江苏省 | 2026-11-16 第二轮 | 199 | 63 / 136 | [PDF](docs/reports/jiangsu_report_20261116.pdf) | [jiangsu/](data/provincial/jiangsu/) | [Release](https://github.com/XuYiheng-code/AI--policy-in-China/releases/tag/data-jiangsu-20261116)（197 MB） |
@@ -45,7 +46,7 @@
 | P0 准备 | 执行环境、名录、建库脚本 | 🔄 基本就绪，验收门 G0 未过 |
 | P1 试点 | 11 个单元全流程，校准口径与提示词 | ⬜ 未做（先行开展了中央采集） |
 | P2 中央 | 66 个机关单元 | 🔄 采集中，见下方摘要 |
-| P3 省级 | 32 个单元 | 🔄 浙江、北京、天津、河北、内蒙古、上海、江苏、安徽、福建、江西、山东、湖南、广东、重庆、陕西、甘肃 16 个单元已整理（均未验收），其余未开始 |
+| P3 省级 | 32 个单元 | 🔄 浙江、北京、天津、河北、山西、内蒙古、上海、江苏、安徽、福建、江西、山东、湖南、广东、重庆、陕西、甘肃 17 个单元已整理（均未验收），其余未开始 |
 | P4 第三层 | 451 个单元，按省分批 | ⬜ |
 | P5 全库质检 | 去重、关系、召回估计、冻结 v1.0 | ⬜ |
 
@@ -90,6 +91,7 @@
 | 北京 | 427 | 110 | 357 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；18 项边界、129 条待定（经开区 128 条，层级口径未定）等裁决；359 条法宝题录没对上官网件；公报逐期目录 403、16 个部门站停站 |
 | 天津 | 208 | 49 | 173 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；市政府门户对脚本 403、市工信局验证跳转，两站文件未下载，A 级偏低；24 项边界、4 条待定等裁决；132 条法宝题录没对上官网件 |
 | 河北 | 89 | 28 | 74 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；交通、生态环境等 4 个厅局对脚本 403、住建厅 412，另 5 个厅局打不开或检索不可达；工信厅只能按标题检索；14 项边界等裁决；19 份标题或段落直接讲 AI 的法宝题录没对上官网件（均已写查找结果） |
+| 山西 | 143 | 15 | 126 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；门户和部门站检索拆词，45 个检索式到页数上限未翻完；省委、网信办、数据局无独立网站可查；17 条中央、外省转载件在阅读层改判不计入，7 条综改示范区来源待定（功能区口径未定），31 条边界等裁决；34 份题录段落直接讲 AI 的法宝题录没对上官网件（均已写查找结果） |
 | 内蒙古 | 134 | 22 | 117 份（脚本判断，未逐份对原件） | 执行与把关为同一模型，没有独立盲审；门户检索首轮按拆词跑，靠整词重查筛选，2,921 条拆词噪声未下载；区高院 403，网信办检索只有首页；和林格尔绿色算力若干意见待定（算力口径未定），11 项边界等裁决；9 份标题或条目直接讲 AI 的法宝题录没对上官网件（均已写查找结果） |
 | 上海 | 278 | 66 | 277 份 | 1,154 份门户原件已下载未读、7,708 个部门 URL 未取文、1,812 条题录未筛 |
 | 江苏 | 199 | 63 | — | 门户、公报 403；浙江影子清单 459 条中 435 条被拦截 |
